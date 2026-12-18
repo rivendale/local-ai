@@ -1,5 +1,7 @@
 # local-ai
 
+> **Consolidated (2026-12-17):** Active maintenance of our AI-agent hygiene and data-boundary guidance has moved to **[rivendale/overbuilt](https://github.com/rivendale/overbuilt)** (see [`SECURITY-AUDIT.md`](https://github.com/rivendale/overbuilt/blob/main/SECURITY-AUDIT.md)) and **[resourcehub.net](https://resourcehub.net/)** for vetted open-source tools. This repository is preserved as a read-only reference (including its offline synthetic PII detector bake-off).
+
 > Part of a set of public repos maintained separately. Start at
 > [hsi-operator](https://github.com/rivendale/hsi-operator): it says what each one is for and
 > when to read it.
